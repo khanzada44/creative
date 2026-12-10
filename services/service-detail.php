@@ -61,17 +61,32 @@ if ($slug === 'web-design-development' || ($service['slug'] ?? '') === 'web-desi
         }, $cvgPricing['web']['packages']);
     }
 }
-$heroImage        = $service['bannerImage'] ?? '';
-
+$heroImage    = trim($service['bannerImage'] ?? '');
 $heroImageUrl = '';
+$heroType     = '';      // 'image' | 'video' | 'vimeo'
+$heroVimeoUrl = '';
+
 if ($heroImage !== '') {
-    if (preg_match('~^(https?:)?//~i', $heroImage)) {
-        $heroImageUrl = $heroImage;
-    } elseif (is_file(dirname(__DIR__) . '/' . ltrim($heroImage, '/'))) {
-        $heroImageUrl = cvg_url(ltrim($heroImage, '/'));
+    if (preg_match('~vimeo\.com/(?:video/)?(\d+)(?:/([a-z0-9]+))?(?:\?.*?\bh=([a-z0-9]+))?~i', $heroImage, $vm)) {
+        /* Vimeo link (vimeo.com/ID/HASH ya player.vimeo.com/video/ID?h=HASH) */
+        $vHash = $vm[3] ?? ($vm[2] ?? '');
+        $heroType = 'vimeo';
+        $heroVimeoUrl = 'https://player.vimeo.com/video/' . $vm[1]
+            . '?' . ($vHash !== '' ? 'h=' . $vHash . '&' : '')
+            . 'background=1&autoplay=1&loop=1&muted=1';
+    } else {
+        if (preg_match('~^(https?:)?//~i', $heroImage)) {
+            $heroImageUrl = $heroImage;
+        } elseif (is_file(dirname(__DIR__) . '/' . ltrim($heroImage, '/'))) {
+            $heroImageUrl = cvg_url(ltrim($heroImage, '/'));
+        }
+        if ($heroImageUrl !== '') {
+            /* Extension dekh kar: video file ya image */
+            $heroExt  = strtolower(pathinfo(parse_url($heroImage, PHP_URL_PATH) ?: $heroImage, PATHINFO_EXTENSION));
+            $heroType = in_array($heroExt, ['mp4', 'webm', 'ogg', 'ogv', 'mov', 'm4v'], true) ? 'video' : 'image';
+        }
     }
 }
-
 $faqTitle      = $service['faqTitle'] ?? 'Frequently Asked Questions';
 $faqSubtitle   = $service['faqSubtitle'] ?? '';
 $faqItems      = $service['faqItems'] ?? [];
@@ -137,6 +152,52 @@ $faqSchema = [
                 max-width: 100%;
             }
         }
+
+        /* Hero banner: video (mp4/webm) ya Vimeo, text ke peeche */
+        .cvg-svc-hero.cvg-svc-hero--video {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .cvg-svc-hero--video .cvg-svc-hero-media {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            pointer-events: none;
+        }
+
+        .cvg-svc-hero--video .cvg-svc-hero-vimeo {
+            overflow: hidden;
+        }
+
+        .cvg-svc-hero--video .cvg-svc-hero-vimeo iframe {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            height: 100%;
+            min-width: 100%;
+            aspect-ratio: 16 / 9;
+            border: 0;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Text parhne ke liye halka dark parda */
+        .cvg-svc-hero--video .cvg-svc-hero-shade {
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(90deg, rgba(0, 20, 16, .85) 0%, rgba(0, 20, 16, .6) 50%, rgba(0, 20, 16, .3) 100%);
+            pointer-events: none;
+        }
+
+        .cvg-svc-hero--video .cvg-svc-wrap {
+            position: relative;
+            z-index: 1;
+        }
     </style>
     <script>
         document.documentElement.classList.add('js');
@@ -167,7 +228,16 @@ $faqSchema = [
 <body>
     <?php include dirname(__DIR__) . '/includes/header.php'; ?>
     <div class="cvg-svc" id="cvg-svc">
-        <section class="cvg-svc-hero<?= $heroImageUrl !== '' ? ' cvg-svc-hero--img' : '' ?>" <?= $heroImageUrl !== '' ? ' style="--svc-hero-img:url(&quot;' . h($heroImageUrl) . '&quot;)"' : '' ?>>
+        <?php $heroIsMotion = ($heroType === 'video' || $heroType === 'vimeo'); ?>
+        <section class="cvg-svc-hero<?= $heroType !== '' ? ' cvg-svc-hero--img' : '' ?><?= $heroIsMotion ? ' cvg-svc-hero--video' : '' ?>" <?= $heroType === 'image' ? ' style="--svc-hero-img:url(&quot;' . h($heroImageUrl) . '&quot;)"' : ($heroIsMotion ? ' style="--svc-hero-img:none"' : '') ?>>
+            <?php if ($heroType === 'video'): ?>
+                <video class="cvg-svc-hero-media" src="<?= h($heroImageUrl) ?>" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+            <?php elseif ($heroType === 'vimeo'): ?>
+                <div class="cvg-svc-hero-media cvg-svc-hero-vimeo" aria-hidden="true">
+                    <iframe src="<?= h($heroVimeoUrl) ?>" title="<?= h($title) ?> video" allow="autoplay; fullscreen; picture-in-picture" tabindex="-1"></iframe>
+                </div>
+            <?php endif; ?>
+            <?php if ($heroIsMotion): ?><span class="cvg-svc-hero-shade" aria-hidden="true"></span><?php endif; ?>
             <div class="cvg-svc-wrap">
                 <p class="cvg-svc-eyebrow">Our Services</p>
                 <h1 class="cvg-svc-h1"><?= h($title) ?></h1>
@@ -343,6 +413,11 @@ $faqSchema = [
                     });
                 })();
             </script>
+        <?php endif; ?>
+
+        <!-- ============ OUR PROCESS (sirf video-animation-services page par) ============ -->
+        <?php if (($service['slug'] ?? '') === 'video-animation-services'): ?>
+            <?php include dirname(__DIR__) . '/includes/video-process.php'; ?>
         <?php endif; ?>
 
         <!-- ============ PRICING (service-specific plans) ============ -->

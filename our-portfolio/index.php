@@ -1,7 +1,7 @@
 <?php
 $casesHero = [
   'eyebrow' => 'Our work',
-  'title'   => 'Cases',
+  'title'   => 'Portfolio',
   'lead'    => 'No two businesses have the same starting point. So why should their solutions look alike? Some projects call for a complete rethink. Others need a sharper identity, a more intuitive digital experience, or technology that finally works the way the business needs it to.',
 ];
 
@@ -33,7 +33,6 @@ $latestCases = [
 $casesFirstBatch = 8;
 
 $portfolioTabs = [
-  'all'      => 'All',
   'web'      => 'Web',
   'logo'     => 'Logo',
   'branding' => 'Branding',
@@ -41,37 +40,55 @@ $portfolioTabs = [
 ];
 
 $portfolioItems = [
+  /* Logo: 'image path' => 'niche key' (niche keys neeche $logoNiches mein hain).
+     ABHI KE LIYE categories random lagi hain (test ke liye). Asal logos aane par
+     har logo ke aage sahi key likh dein, ya logos ko category folder mein rakh dein.
+     Niche khaali ('') ho to logo sirf "All logos" mein dikhega. */
   'logo' => [
-    'assets/img/portfolio/logo/39.jpg',
-    'assets/img/portfolio/logo/38.png',
-    'assets/img/portfolio/logo/37.png',
-    'assets/img/portfolio/logo/37.jpg',
-    'assets/img/portfolio/logo/36.png',
-    'assets/img/portfolio/logo/35.png',
-    'assets/img/portfolio/logo/34.png',
-    'assets/img/portfolio/logo/33.png',
-    'assets/img/portfolio/logo/32.jpg',
-    'assets/img/portfolio/logo/31.jpg',
-    'assets/img/portfolio/logo/30.jpg',
-    'assets/img/portfolio/logo/29.jpg',
-    'assets/img/portfolio/logo/28.jpg',
-    'assets/img/portfolio/logo/27.jpg',
-    'assets/img/portfolio/logo/26.jpg',
-    'assets/img/portfolio/logo/25.jpg',
-    'assets/img/portfolio/logo/20.png',
-    'assets/img/portfolio/logo/19.png',
-    'assets/img/portfolio/logo/18.png',
-    'assets/img/portfolio/logo/17.png',
-    'assets/img/portfolio/logo/16.png',
-    'assets/img/portfolio/logo/15.png',
-    'assets/img/portfolio/logo/13.png',
-    'assets/img/portfolio/logo/12.png',
-    'assets/img/portfolio/logo/11.jpg',
-    'assets/img/portfolio/logo/10.png',
-    'assets/img/portfolio/logo/9.png',
-    'assets/img/portfolio/logo/8.png',
-    'assets/img/portfolio/logo/7.jpg',
-    'assets/img/portfolio/logo/6.png',
+    'assets/img/portfolio/logo/food-restaurant-icon-4.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-2.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-1.webp'    => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-3.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-5.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-7.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-6.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/food-restaurant-icon-8.jpg'     => 'restaurant',
+    'assets/img/portfolio/logo/realestate-icon-1.png'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-8.png'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-2.png'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-3.png'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-4.png'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-5.jpg'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-6.jpg'     => 'realestate',
+    'assets/img/portfolio/logo/realestate-icon-7.png'     => 'realestate',
+    'assets/img/portfolio/logo/28.jpg'     => 'realestate',
+    'assets/img/portfolio/logo/tech-icon-1.jpg'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-2.webp'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-3.jpg'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-4.png'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-5.png'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-6.jpg'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-7.jpg'     => 'tech',
+    'assets/img/portfolio/logo/tech-icon-8.jpg'     => 'tech',
+    'assets/img/portfolio/logo/health-medical-icon-1.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-2.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-3.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-4.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-5.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-6.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-7.jpg'     => 'health',
+    'assets/img/portfolio/logo/health-medical-icon-8.png'     => 'health',
+    'assets/img/portfolio/logo/beauty-fashion-icon-1.jpg'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-2.jpg'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-3.jpg'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-4.png'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-5.jpg'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-6.jpg'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-7.png'     => 'beauty',
+    'assets/img/portfolio/logo/beauty-fashion-icon-8.png'     => 'beauty',
+    'assets/img/portfolio/logo/31.jpg'     => 'health',
+    'assets/img/portfolio/logo/20.png'     => 'beauty',
+    'assets/img/portfolio/logo/15.png'     => 'health',
   ],
   /* Web: every assets/img/portfolio-img-*.webp, sorted by name */
   'web' => 'assets/img/portfolio-img-*.webp',
@@ -84,19 +101,52 @@ $portfolioItems = [
     'assets/img/portfolio/branding/branding-06.jpg',
     'assets/img/portfolio/branding/branding-08.jpg',
     'assets/img/portfolio/branding/branding-08-1.jpg',
-    'assets/img/portfolio/branding/branding-09.jpg',
   ],
   'video' => [
     'assets/img/portfolio/video/5.jpg',
     'assets/img/portfolio/video/4.png',
     'assets/img/portfolio/video/3.jpg',
-    'assets/img/portfolio/video/2.png',
-    'assets/img/portfolio/video/1.jpg',
     'assets/img/portfolio/video/img-8.png',
   ],
   'apps' => [
     'assets/img/portfolio/apps/cb316a174565023.64a4ae0db7808-removebg-preview.png',
   ],
+];
+
+/* Video Animations tab: Vimeo videos [video id, h= hash, title, thumbnail]
+   (Vimeo embed code se: player.vimeo.com/video/ID?h=HASH)
+   Thumbnail na ho / file na mile to Vimeo ki apni thumbnail lag jayegi */
+$portfolioVideos = [
+  ['1206896188', '06a7a778f8', 'Video animation', 'assets/videos/cc-video-thumbnails/thumb-1-dog.jpg'],
+  ['1206897489', '3068405e75', 'Video animation', 'assets/videos/cc-video-thumbnails/thumb-2-money.jpg'],
+  ['1206899439', 'a184653ea5', 'Video animation', 'assets/videos/cc-video-thumbnails/thumb-3-snake.jpg'],
+  ['1207458163', 'c854123ee8', 'Video animation', 'assets/videos/cc-video-thumbnails/thumb-4-girl.jpg'],
+  ['1207458162', '42c20a37cc', 'Video animation', 'assets/videos/cc-video-thumbnails/thumb-5-monks.jpg'],
+];
+
+/* Logo tab ki niche categories: 'key' => 'Naam'
+   Sirf woh niche button dikhega jis mein kam se kam ek logo ho.
+
+   SAB SE ASAAN TAREEQA: logos ko category ke folder mein rakh dein, code khud utha lega:
+     assets/img/portfolio/logo/restaurant/abc.png   -> Food & Restaurant
+     assets/img/portfolio/logo/tech/xyz.jpg         -> Tech & IT
+     assets/img/portfolio/logo/bakery/123.png       -> "Bakery" (nayi category khud ban jayegi)
+   Folder ka naam neeche wali key ho to yahan wala naam dikhega, warna folder ka naam. */
+$logoNiches = [
+  'restaurant'   => 'Food & Restaurant',
+  'realestate'   => 'Real Estate',
+  'tech'         => 'Tech & IT',
+  'health'       => 'Health & Medical',
+  'fitness'      => 'Fitness & Sports',
+  'beauty'       => 'Beauty & Fashion',
+  'education'    => 'Education',
+  'construction' => 'Construction',
+  'finance'      => 'Finance & Consulting',
+  'automotive'   => 'Automotive',
+  'ecommerce'    => 'E-commerce & Retail',
+  'travel'       => 'Travel & Hospitality',
+  'nonprofit'    => 'Non-profit & Community',
+  'other'        => 'Other',
 ];
 
 $portfolioLabels = [
@@ -146,7 +196,15 @@ if (!function_exists('cvg_cs_has')) {
 if (!function_exists('cvg_port_images')) {
   function cvg_port_images($source, $root)
   {
-    if (is_array($source)) return array_values(array_filter($source, 'strlen'));
+    if (is_array($source)) {
+      /* list ['a.jpg', ...] ya ['a.jpg' => 'niche', ...] dono chalte hain */
+      $out = [];
+      foreach ($source as $k => $v) {
+        $p = is_string($k) ? $k : $v;
+        if (is_string($p) && $p !== '') $out[] = $p;
+      }
+      return $out;
+    }
     $files = glob(rtrim($root, '/\\') . '/' . ltrim($source, '/'), GLOB_NOSORT) ?: [];
     natcasesort($files);
     $base = str_replace('\\', '/', rtrim($root, '/\\'));
@@ -158,6 +216,55 @@ if (!function_exists('cvg_port_images')) {
 $cvgArrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>';
 $cvgPlay  = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>';
 $firstTab = array_key_first($portfolioTabs);
+
+/* Logo folders ki SAARI images bhi dikhao (jo upar list mein nahi hain, woh sirf "All logos" mein).
+   Category folder (logo/<category>/abc.png) ho to us category mein. */
+$logoFolderBases = ['assets/img/portfolio/logo', 'assets/images/portfolio/logo'];
+if (isset($portfolioItems['logo']) && is_array($portfolioItems['logo'])) {
+  $isImg = function ($f) {
+    return is_file($f) && preg_match('~\.(jpe?g|png|webp|gif|svg|avif)$~i', $f);
+  };
+  foreach ($logoFolderBases as $logoFolderBase) {
+    $absBase = rtrim($cvgRoot, '/\\') . '/' . $logoFolderBase;
+    if (!is_dir($absBase)) continue;
+
+    $files = array_filter(glob($absBase . '/*') ?: [], $isImg);
+    natcasesort($files);
+    foreach ($files as $f) {
+      $rel = $logoFolderBase . '/' . basename($f);
+      if (!isset($portfolioItems['logo'][$rel])) $portfolioItems['logo'][$rel] = '';
+    }
+
+    $logoDirs = glob($absBase . '/*', GLOB_ONLYDIR) ?: [];
+    natcasesort($logoDirs);
+    foreach ($logoDirs as $dir) {
+      $key = strtolower(basename($dir));
+      if ($key === '' || $key[0] === '.' || $key[0] === '_') continue;
+      $files = array_filter(glob($dir . '/*') ?: [], $isImg);
+      if (!$files) continue;
+      natcasesort($files);
+      if (!isset($logoNiches[$key])) $logoNiches[$key] = ucwords(str_replace(['-', '_'], ' ', $key));
+      foreach ($files as $f) {
+        $rel = $logoFolderBase . '/' . basename($dir) . '/' . basename($f);
+        if (!isset($portfolioItems['logo'][$rel])) $portfolioItems['logo'][$rel] = $key;
+      }
+    }
+  }
+}
+
+/* Logo niches jin mein logo maujood hain (count ke saath) */
+$logoNicheCount = [];
+$logoTotal = 0;
+if (!empty($portfolioItems['logo']) && is_array($portfolioItems['logo'])) {
+  foreach ($portfolioItems['logo'] as $k => $v) {
+    $lp = is_string($k) ? $k : $v;
+    if (!is_string($lp) || $lp === '' || !cvg_cs_has($lp, $cvgRoot)) continue;
+    $logoTotal++;
+    if (!is_string($k) || !is_string($v) || $v === '' || !isset($logoNiches[$v])) continue;
+    $logoNicheCount[$v] = ($logoNicheCount[$v] ?? 0) + 1;
+  }
+}
+$logoNicheTabs = array_intersect_key($logoNiches, $logoNicheCount);   /* $logoNiches wali tarteeb */
 ?>
 <?php
 /* Header + mobile viewport fix:
@@ -639,6 +746,80 @@ echo $cvgHead;
     color: var(--cs-mint-l)
   }
 
+  /* Logo niche sub-tabs */
+  .cvg-cs .cvg-cs-subtabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    max-width: 980px;
+    margin: -22px auto 38px;
+    padding: 14px;
+    border-radius: 22px;
+    border: 1px solid rgba(242, 245, 244, .12);
+    background: rgba(0, 33, 27, .35);
+    animation: cvgCsSubIn .45s var(--cs-ease)
+  }
+
+  .cvg-cs .cvg-cs-subtabs[hidden] {
+    display: none
+  }
+
+  @keyframes cvgCsSubIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px)
+    }
+  }
+
+  .cvg-cs .cvg-cs-subtab {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 36px;
+    margin: 0;
+    padding: 0 8px 0 16px;
+    border-radius: 999px;
+    color: var(--cs-text-2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+    text-transform: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background .3s, color .3s, border-color .3s
+  }
+
+  .cvg-cs .cvg-cs-subtab span {
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 999px;
+    display: inline-grid;
+    place-items: center;
+    background: rgba(242, 245, 244, .1);
+    font-size: 11px;
+    font-weight: 600
+  }
+
+  .cvg-cs .cvg-cs-subtab:hover {
+    border-color: var(--cs-mint-l);
+    color: var(--cs-mint-l)
+  }
+
+  .cvg-cs .cvg-cs-subtab.cvg-cs-subtab--on,
+  .cvg-cs .cvg-cs-subtab.cvg-cs-subtab--on:hover {
+    border-color: var(--cs-mint-l);
+    background: rgba(95, 240, 200, .16);
+    color: var(--cs-mint-l)
+  }
+
+  .cvg-cs .cvg-cs-subtab.cvg-cs-subtab--on span {
+    background: var(--cs-mint);
+    color: var(--cs-ink)
+  }
+
   .cvg-cs .cvg-cs-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -789,6 +970,25 @@ echo $cvgHead;
     }
   }
 
+  /* Video Animations tab: 16:9 cards (thumbnails 1280x720, logo poora dikhe) */
+  .cvg-cs .cvg-cs-item--video .cvg-cs-item-media {
+    aspect-ratio: 16/9
+  }
+
+  /* Vimeo video cards */
+  .cvg-cs .cvg-cs-item--vimeo .cvg-cs-item-media {
+    background: var(--cs-grad)
+  }
+
+  .cvg-cs .cvg-cs-item--vimeo .cvg-cs-item-img {
+    opacity: 0;
+    transition: opacity .5s, transform .8s var(--cs-ease)
+  }
+
+  .cvg-cs .cvg-cs-item--vimeo.cvg-cs-vready .cvg-cs-item-img {
+    opacity: 1
+  }
+
   /* ===== 4. CTA ===== */
   .cvg-cs .cvg-cs-cta {
     padding: 110px 0
@@ -895,6 +1095,24 @@ echo $cvgHead;
   .cvg-cs-lb button:focus-visible {
     outline: 2px solid #5FF0C8;
     outline-offset: 3px
+  }
+
+  .cvg-cs-lb [hidden] {
+    display: none !important
+  }
+
+  .cvg-cs-lb.cvg-cs-lb--video .cvg-cs-lb-stage {
+    width: min(1100px, 100%);
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    background: #000
+  }
+
+  .cvg-cs-lb .cvg-cs-lb-frame {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0
   }
 
   .cvg-cs-lb .cvg-cs-lb-close {
@@ -1127,6 +1345,28 @@ echo $cvgHead;
       padding: 0 18px
     }
 
+    /* logo niches: ek line, side mein swipe */
+    .cvg-cs .cvg-cs-subtabs {
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      margin: -14px -16px 24px;
+      padding: 2px 16px 8px;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch
+    }
+
+    .cvg-cs .cvg-cs-subtabs::-webkit-scrollbar {
+      display: none
+    }
+
+    .cvg-cs .cvg-cs-subtab {
+      flex: none
+    }
+
     .cvg-cs .cvg-cs-grid {
       gap: 8px
     }
@@ -1234,7 +1474,7 @@ echo $cvgHead;
       <div class="cvg-cs-head cvg-cs-reveal">
         <div>
           <p class="cvg-cs-eyebrow">Portfolio</p>
-          <h2 class="cvg-cs-h2">Our latest <span class="cvg-cs-mint">cases.</span></h2>
+          <h2 class="cvg-cs-h2">Our latest <span class="cvg-cs-mint">Portfolio.</span></h2>
         </div>
         <p class="cvg-cs-head-lead">We always try to implement our creative ideas at the highest level. You can see it by looking at our portfolio.</p>
       </div>
@@ -1276,20 +1516,51 @@ echo $cvgHead;
         <?php endforeach; ?>
       </div>
 
+      <?php if (!empty($logoNicheTabs) && isset($portfolioTabs['logo'])): ?>
+        <div class="cvg-cs-subtabs" role="group" aria-label="Filter logos by niche"<?= $firstTab === 'logo' ? '' : ' hidden' ?>>
+          <button type="button" class="cvg-cs-subtab cvg-cs-subtab--on" data-niche="all" aria-pressed="true">All logos</span></button>
+          <?php foreach ($logoNicheTabs as $nk => $nn): ?>
+            <button type="button" class="cvg-cs-subtab" data-niche="<?= cvg_e($nk) ?>" aria-pressed="false"><?= cvg_e($nn) ?></button>
+          <?php endforeach; ?>
+        </div>
+      <?php endif; ?>
+
       <div class="cvg-cs-frame">
         <div class="cvg-cs-grid">
           <?php foreach ($portfolioItems as $cat => $source):
             if (!isset($portfolioTabs[$cat])) continue;
             $label = $portfolioLabels[$cat] ?? $portfolioTabs[$cat];
+
+            /* Vimeo videos (Video Animations tab) */
+            if ($cat === 'video' && !empty($portfolioVideos)):
+              foreach ($portfolioVideos as $v):
+                $vid  = preg_replace('~\D~', '', (string) ($v[0] ?? ''));
+                if ($vid === '') continue;
+                $vh   = preg_replace('~[^a-zA-Z0-9]~', '', (string) ($v[1] ?? ''));
+                $vt   = $v[2] ?? $label;
+                $vurl = 'https://player.vimeo.com/video/' . $vid . ($vh !== '' ? '?h=' . $vh : '');
+                $vthumb = (!empty($v[3]) && cvg_cs_has($v[3], $cvgRoot)) ? cvg_cs_img($v[3]) : '';
+                $show = ($firstTab === 'all' || $firstTab === $cat);
+          ?>
+              <a href="<?= cvg_e($vurl) ?>" class="cvg-cs-item cvg-cs-item--video cvg-cs-item--vimeo<?= $vthumb !== '' ? ' cvg-cs-vready' : '' ?><?= $show ? ' cvg-cs-in' : ' cvg-cs-hide' ?>" data-cat="video" data-lb="port" data-vimeo="<?= cvg_e($vid) ?>" data-vh="<?= cvg_e($vh) ?>" aria-label="<?= cvg_e($vt) ?>: play video">
+                <span class="cvg-cs-item-media"><img<?= $vthumb !== '' ? ' src="' . cvg_e($vthumb) . '"' : '' ?> alt="<?= cvg_e($vt) ?>" loading="lazy" class="cvg-cs-item-img"></span>
+                <span class="cvg-cs-play"><?= $cvgPlay ?></span>
+                <span class="cvg-cs-overlay" aria-hidden="true"><span class="cvg-cs-tag"><?= cvg_e($vt) ?></span><span class="cvg-cs-go"><?= $cvgArrow ?></span></span>
+              </a>
+          <?php
+              endforeach;
+            endif;
             foreach (cvg_port_images($source, $cvgRoot) as $img):
               if (!cvg_cs_has($img, $cvgRoot)) continue;
               $url  = cvg_cs_img($img);
               $show = ($firstTab === 'all' || $firstTab === $cat);
+              $niche = (is_array($source) && isset($source[$img]) && is_string($source[$img])) ? $source[$img] : '';
+              $nicheName = ($niche !== '' && isset($logoNiches[$niche])) ? $logoNiches[$niche] : '';
           ?>
-              <a href="<?= cvg_e($url) ?>" class="cvg-cs-item cvg-cs-item--<?= cvg_e($cat) ?><?= $show ? ' cvg-cs-in' : ' cvg-cs-hide' ?>" data-cat="<?= cvg_e($cat) ?>" data-lb="port" aria-label="<?= cvg_e($label) ?>: open large image">
+              <a href="<?= cvg_e($url) ?>" class="cvg-cs-item cvg-cs-item--<?= cvg_e($cat) ?><?= $show ? ' cvg-cs-in' : ' cvg-cs-hide' ?>" data-cat="<?= cvg_e($cat) ?>"<?= $nicheName !== '' ? ' data-niche="' . cvg_e($niche) . '"' : '' ?> data-lb="port" aria-label="<?= cvg_e($nicheName !== '' ? $nicheName . ' ' . $label : $label) ?>: open large image">
                 <span class="cvg-cs-item-media"><img src="<?= cvg_e($url) ?>" alt="<?= cvg_e($label) ?> project" loading="lazy" class="cvg-cs-item-img"></span>
                 <?php if ($cat === 'video'): ?><span class="cvg-cs-play"><?= $cvgPlay ?></span><?php endif; ?>
-                <span class="cvg-cs-overlay" aria-hidden="true"><span class="cvg-cs-tag"><?= cvg_e($label) ?></span><span class="cvg-cs-go"><?= $cvgArrow ?></span></span>
+                <span class="cvg-cs-overlay" aria-hidden="true"><span class="cvg-cs-tag"><?= cvg_e($nicheName !== '' ? $nicheName : $label) ?></span><span class="cvg-cs-go"><?= $cvgArrow ?></span></span>
               </a>
           <?php endforeach;
           endforeach; ?>
@@ -1382,47 +1653,102 @@ echo $cvgHead;
       hoverScroll(c, '.cvg-cs-item-media', '.cvg-cs-item-img');
     });
 
-    /* ---------- Portfolio tabs ---------- */
+    /* ---------- Vimeo thumbnails (sirf jahan apni thumbnail nahi lagi) ---------- */
+    $$('[data-vimeo]').forEach(function(el) {
+      var img = el.querySelector('.cvg-cs-item-img');
+      if (!img || img.getAttribute('src') || !window.fetch) return;
+      var id = el.getAttribute('data-vimeo'),
+        h = el.getAttribute('data-vh');
+      var page = 'https://vimeo.com/' + id + (h ? '/' + h : '');
+      fetch('https://vimeo.com/api/oembed.json?width=960&url=' + encodeURIComponent(page))
+        .then(function(r) {
+          return r.ok ? r.json() : null;
+        })
+        .then(function(d) {
+          if (!d || !d.thumbnail_url) return;
+          img.onload = function() {
+            el.classList.add('cvg-cs-vready');
+          };
+          img.src = d.thumbnail_url;
+          if (d.title) img.alt = d.title;
+        })
+        .catch(function() {});
+    });
+
+    /* ---------- Portfolio tabs + logo niches ---------- */
     var tabs = $$('.cvg-cs-tab'),
+      subWrap = root.querySelector('.cvg-cs-subtabs'),
+      subs = $$('.cvg-cs-subtab'),
       grid = root.querySelector('.cvg-cs-grid'),
       items = $$('.cvg-cs-item'),
+      onTab = root.querySelector('.cvg-cs-tab--on'),
+      curCat = onTab ? onTab.getAttribute('data-filter') : 'all',
+      curNiche = 'all',
       busy = false;
+
+    function setOn(list, cls, el) {
+      list.forEach(function(x) {
+        var on = x === el;
+        x.classList.toggle(cls, on);
+        x.setAttribute('aria-pressed', String(on));
+      });
+    }
+
+    function applyFilter() {
+      if (busy) return;
+      busy = true;
+      grid.classList.add('cvg-cs-grid--out');
+      setTimeout(function() {
+        var n = 0;
+        items.forEach(function(it) {
+          var on = curCat === 'all' || it.getAttribute('data-cat') === curCat;
+          if (on && curCat === 'logo' && curNiche !== 'all') on = it.getAttribute('data-niche') === curNiche;
+          it.classList.toggle('cvg-cs-hide', !on);
+          it.classList.remove('cvg-cs-in');
+          if (on) it.style.setProperty('--cs-d', (Math.min(n++, 11) * 0.05) + 's');
+        });
+        grid.classList.remove('cvg-cs-grid--out');
+        requestAnimationFrame(function() {
+          requestAnimationFrame(function() {
+            items.forEach(function(it) {
+              if (!it.classList.contains('cvg-cs-hide')) it.classList.add('cvg-cs-in');
+            });
+          });
+        });
+        busy = false;
+      }, reduce ? 0 : 280);
+    }
+
     tabs.forEach(function(t) {
       t.addEventListener('click', function() {
         if (busy || t.classList.contains('cvg-cs-tab--on')) return;
-        busy = true;
-        tabs.forEach(function(x) {
-          var on = x === t;
-          x.classList.toggle('cvg-cs-tab--on', on);
-          x.setAttribute('aria-pressed', String(on));
-        });
-        var cat = t.getAttribute('data-filter');
-        grid.classList.add('cvg-cs-grid--out');
-        setTimeout(function() {
-          var n = 0;
-          items.forEach(function(it) {
-            var on = cat === 'all' || it.getAttribute('data-cat') === cat;
-            it.classList.toggle('cvg-cs-hide', !on);
-            it.classList.remove('cvg-cs-in');
-            if (on) it.style.setProperty('--cs-d', (Math.min(n++, 11) * 0.05) + 's');
-          });
-          grid.classList.remove('cvg-cs-grid--out');
-          requestAnimationFrame(function() {
-            requestAnimationFrame(function() {
-              items.forEach(function(it) {
-                if (!it.classList.contains('cvg-cs-hide')) it.classList.add('cvg-cs-in');
-              });
-            });
-          });
-          busy = false;
-        }, reduce ? 0 : 280);
+        setOn(tabs, 'cvg-cs-tab--on', t);
+        curCat = t.getAttribute('data-filter');
+        /* Logo tab: neeche niche categories dikhao, "All logos" se shuru */
+        curNiche = 'all';
+        if (subWrap) {
+          subWrap.hidden = curCat !== 'logo';
+          setOn(subs, 'cvg-cs-subtab--on', subs[0]);
+        }
+        applyFilter();
+      });
+    });
+
+    subs.forEach(function(b) {
+      b.addEventListener('click', function() {
+        if (busy || b.classList.contains('cvg-cs-subtab--on')) return;
+        setOn(subs, 'cvg-cs-subtab--on', b);
+        curNiche = b.getAttribute('data-niche');
+        applyFilter();
       });
     });
 
     /* ---------- Lightbox (cases and portfolio each page through their own visible images) ---------- */
     var lb = root.querySelector('.cvg-cs-lb'),
       lbImg = lb.querySelector('.cvg-cs-lb-img'),
-      lbCount = lb.querySelector('.cvg-cs-lb-count');
+      lbCount = lb.querySelector('.cvg-cs-lb-count'),
+      lbStage = lb.querySelector('.cvg-cs-lb-stage'),
+      lbFrame = null;
     var list = [],
       idx = 0,
       last = null;
@@ -1434,10 +1760,39 @@ echo $cvgHead;
       });
     }
 
+    function stopVideo() {
+      if (lbFrame) {
+        lbFrame.src = 'about:blank';
+        lbFrame.hidden = true;
+      }
+    }
+
     function render() {
       var el = list[idx],
-        img = el.querySelector('img');
-      lbImg.src = el.getAttribute('href');
+        img = el.querySelector('img'),
+        vid = el.getAttribute('data-vimeo');
+      lb.classList.toggle('cvg-cs-lb--video', !!vid);
+      if (vid) {
+        /* Vimeo video: iframe player, autoplay */
+        lbImg.hidden = true;
+        lbImg.removeAttribute('src');
+        if (!lbFrame) {
+          lbFrame = document.createElement('iframe');
+          lbFrame.className = 'cvg-cs-lb-frame';
+          lbFrame.title = 'Video player';
+          lbFrame.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share');
+          lbFrame.setAttribute('allowfullscreen', '');
+          lbFrame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+          lbStage.appendChild(lbFrame);
+        }
+        var h = el.getAttribute('data-vh');
+        lbFrame.hidden = false;
+        lbFrame.src = 'https://player.vimeo.com/video/' + vid + '?' + (h ? 'h=' + h + '&' : '') + 'autoplay=1&title=0&byline=0&portrait=0';
+      } else {
+        stopVideo();
+        lbImg.hidden = false;
+        lbImg.src = el.getAttribute('href');
+      }
       lbImg.alt = img ? img.alt : '';
       var tall = el.classList.contains('cvg-cs-case') || el.classList.contains('cvg-cs-item--web');
       lb.classList.toggle('cvg-cs-lb--tall', tall);
@@ -1461,9 +1816,10 @@ echo $cvgHead;
     function close() {
       lb.classList.remove('cvg-cs-lb--open');
       document.documentElement.style.overflow = '';
+      stopVideo();
       setTimeout(function() {
         lb.hidden = true;
-        lbImg.src = '';
+        lbImg.removeAttribute('src');
       }, reduce ? 0 : 250);
       if (last) last.focus();
     }

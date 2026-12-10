@@ -111,7 +111,7 @@ if (!function_exists('cvg_nav_on')) {
       </div>
 
 
-      <!-- <a href="<?= cvg_url('cases') ?>" class="nav-link<?= cvg_nav_on('cases', $cvgNavPath) ?>">Cases</a> -->
+      <a href="<?= cvg_url('our-portfolio') ?>" class="nav-link<?= cvg_nav_on('our-portfolio', $cvgNavPath) ?>">Our Work</a>
       <a href="<?= cvg_url('pricing') ?>" class="nav-link<?= cvg_nav_on('pricing', $cvgNavPath) ?>">Pricing</a>
       <a href="<?= cvg_url('contact-us') ?>" class="nav-link<?= cvg_nav_on('contact-us', $cvgNavPath) ?>">Contact</a>
     </nav>
