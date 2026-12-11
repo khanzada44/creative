@@ -214,7 +214,7 @@ if (!function_exists('cvg_nav_on')) {
     </li>
 
     <li><a href="<?= cvg_url('pricing') ?>" class="panel-link">Pricing</a></li>
-    <!-- <li><a href="<?= cvg_url('cases/index.php') ?>" class="panel-link">Cases</a></li> -->
+    <li><a href="<?= cvg_url('our-portfolio') ?>" class="panel-link">Our Work</a></li>
     <li><a href="<?= cvg_url('about') ?>" class="panel-link">About us</a></li>
     <li><a href="<?= cvg_url('contact-us') ?>" class="panel-link">Contact us</a></li>
   </ul>
