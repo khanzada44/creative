@@ -286,8 +286,8 @@ echo $cvgHead;
 <link rel="stylesheet" href="<?= cvg_url('assets/css/footer.css') ?>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-     <title>cases Title</title>
-    <meta name="description" content="cases description">
+<title>Creative Agency Portfolio | Web & Logo Design Projects</title>
+<meta name="description" content="Explore the Creative Agency Portfolio of Creative Converge, featuring professional website design, custom logo creation, brand identity, and video animation projects built for businesses across industries.">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Scroll-reveal flag: set BEFORE the page renders (no flash). Skipped if reduced motion / no IntersectionObserver. -->
