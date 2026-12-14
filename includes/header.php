@@ -227,8 +227,8 @@ if (!function_exists('cvg_nav_on')) {
     </a>
     <a href="mailto:info@creativeconverge.com" class="panel-mail">info@creativeconverge.com</a>
     <div class="panel-socials">
-      <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
-      <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+      <a href="https://www.linkedin.com/company/creative-converge/posts/?viewAsMember=true" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://www.facebook.com/creativeconverge1" target="_blank" rel="noreferrer">Facebook</a>
     </div>
   </div>
 </aside>
