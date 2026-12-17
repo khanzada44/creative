@@ -112,6 +112,7 @@ if (!function_exists('cvg_nav_on')) {
 
 
       <a href="<?= cvg_url('our-portfolio') ?>" class="nav-link<?= cvg_nav_on('our-portfolio', $cvgNavPath) ?>">Our Work</a>
+      <a href="<?= cvg_url('case-study') ?>" class="nav-link<?= cvg_nav_on('case-study', $cvgNavPath) ?>">Case Study</a>
       <a href="<?= cvg_url('pricing') ?>" class="nav-link<?= cvg_nav_on('pricing', $cvgNavPath) ?>">Pricing</a>
       <a href="<?= cvg_url('contact-us') ?>" class="nav-link<?= cvg_nav_on('contact-us', $cvgNavPath) ?>">Contact</a>
     </nav>
@@ -215,6 +216,7 @@ if (!function_exists('cvg_nav_on')) {
 
     <li><a href="<?= cvg_url('pricing') ?>" class="panel-link">Pricing</a></li>
     <li><a href="<?= cvg_url('our-portfolio') ?>" class="panel-link">Our Work</a></li>
+    <li><a href="<?= cvg_url('case-study') ?>" class="panel-link">Case Study</a></li>
     <li><a href="<?= cvg_url('about') ?>" class="panel-link">About us</a></li>
     <li><a href="<?= cvg_url('contact-us') ?>" class="panel-link">Contact us</a></li>
   </ul>
